@@ -1,0 +1,6 @@
+@QuotesService_HostAddress = http://localhost:5070
+
+GET {{QuotesService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

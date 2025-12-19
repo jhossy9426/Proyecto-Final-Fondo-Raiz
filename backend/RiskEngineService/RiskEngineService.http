@@ -1,0 +1,6 @@
+@RiskEngineService_HostAddress = http://localhost:5090
+
+GET {{RiskEngineService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "gWe4V20vDlhhU7oQnUhlNsVfbBfWxrjzyHCBMHQDNfE=",
+  "Source": "RiskEngineService",
+  "BasePath": "_content/RiskEngineService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

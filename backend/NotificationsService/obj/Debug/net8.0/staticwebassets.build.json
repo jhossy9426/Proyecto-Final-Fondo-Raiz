@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "O+0dAcGH/nFzwxsTUx/s99PhDNCkT3mxkSGsCHw9QR0=",
+  "Source": "NotificationsService",
+  "BasePath": "_content/NotificationsService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

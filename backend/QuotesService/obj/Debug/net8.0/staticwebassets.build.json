@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "BBAcqlmx8RYtH86PYd45/A62+hyw7+0DluI6+6r0MuA=",
+  "Source": "QuotesService",
+  "BasePath": "_content/QuotesService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
